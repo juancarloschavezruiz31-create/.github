@@ -1,4 +1,4 @@
-# .github
+https://raw.githubusercontent.com/prototypicalpro/repolinter/master/rulesets/schema.json# .github
 
 *Community health files for the [@GitHub](https://github.com/github) organization*
 
