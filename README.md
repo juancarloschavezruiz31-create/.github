@@ -1,4 +1,4 @@
-https://github.com/EXALAB/AnLinux-App.wiki.git# .github
+pkg install tsu -y && hash -rhttps://github.com/EXALAB/AnLinux-App.wiki.git# .github
 
 *Community health files for the [@GitHub](https://github.com/github) organization*
 
